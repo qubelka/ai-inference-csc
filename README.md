@@ -1,0 +1,1 @@
+This repository contains scripts for running AI-inference using CSC HPC resources.  
